@@ -1,0 +1,103 @@
+Rules to define an identifier
+1. Can contain alphabets, digits and underscore(_).
+2. Should not start with digit.
+3. Should not be keyword or reserved word
+4. Strictly case sensitive
+5. Length may be anything
+
+	a = 10;
+	b = 10.5
+	c = 'a';
+	d = "Testing@123"
+
+Operators
+	1. Arithmetic
+		+	Addition
+		-	Subtraction
+		*	Multiplication
+		/	Division
+		%	Modulus-- Remainder
+	2. Relational 
+		>		10 > 20
+		>=
+		<
+		<=
+		==
+		!=
+	3.Logical -- Short circuit
+		&&	AND
+		||	OR
+		!	NOT
+	4. Increment/Decrement 
+		++/--
+
+
+	x 
+	x++;  ==> x = x + 1
+		X++  ==> POST 
+		++X  ==> PRE
+	X--; ==> X = X - 1
+
+	5. Ternary
+		?:
+
+	   Syntax:
+		<condition>?<true>:<false>;
+	6. Bitwise
+		&	AND
+		|	OR
+		^	XOR
+		~.	NOT, Negation, 1's complement
+		<<	Left shift
+		>>	Right shift
+
+	Decimal		Binary
+	0		   0
+	1		   1
+	2		  10
+	3		  11
+	4		 100
+	5		 101
+	6		 110
+	7		 111
+	8		1000
+	9		1001
+	10		1010
+	11		1011
+	12		1100
+	13		1101
+	14		1110
+	15		1111
+	
+	Assignment
+
+		Simple
+			=
+				x = 10;
+				y = x;
+				x = x + y;
+		Compound or shorthand
+			+=, -=, *=, /=, %=
+			&=, |=, ^=, >>=, <<=
+
+			x = x + 10 ==> x+=10;
+			x = x- y ==> x-=y;
+	Special
+		sizeof()  ==> int x;
+		printf("%d", sizeof(x)); // 4
+		printf("%d", sizeof(100)); // 4
+		printf("%d", sizeof(0.5)); // 8	
+		
+		, (comma)  --> separator
+
+		int x = 10, y = 20, z = 30;
+		; (semicolon)   --> terminator	
+
+	
+
+
+
+
+
+
+
